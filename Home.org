@@ -10,3 +10,4 @@
 | 2015-08-01 | ERROR:  plan should not reference subplan's variable                                                                  | [[http://www.postgresql.org/message-id/2086.1438444757@sss.pgh.pa.us][pgsql-hackers]] |        |
 | 2015-08-01 | ERROR:  failed to assign all NestLoopParams to plan nodes                                                             | [[http://www.postgresql.org/message-id/2086.1438444757@sss.pgh.pa.us][pgsql-hackers]] |        |
 | 2015-08-01 | ERROR:  could not find pathkey item to sort                                                                           | [[http://www.postgresql.org/message-id/2086.1438444757@sss.pgh.pa.us][pgsql-hackers]] |        |
+| 2015-08-01 | ERROR:  could not determine which collation to use for string comparison                                              | [[http://www.postgresql.org/message-id/2086.1438444757@sss.pgh.pa.us][pgsql-hackers]] |        |
