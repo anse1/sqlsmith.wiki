@@ -1,5 +1,5 @@
 
-| discussion                                                                                                            | status |       when |
+| finding/discussion                                                                                                    | status |       when |
 |-----------------------------------------------------------------------------------------------------------------------+--------+------------|
 | [[http://www.postgresql.org/message-id/87vbcyx36q.fsf@credativ.de][ERROR:  cache lookup failed for index 2619]]                                                                            |        | 2015-07-02 |
 | [[http://www.postgresql.org/message-id/87wpxfygg9.fsf@credativ.de][FailedAssertion("!(outer_rel->rows > 0)", File: "indxpath.c", Line: 1911)]]                                             | [[http://git.postgresql.org/pg/commitdiff/358eaa01bf95935f9af968faf5b08d9914f6a445][commit]] | 2015-07-26 |
@@ -14,5 +14,5 @@
 | [[http://www.postgresql.org/message-id/2086.1438444757@sss.pgh.pa.us][ERROR:  could not determine which collation to use for string comparison]]                                              |        | 2015-08-01 |
 | [[http://www.postgresql.org/message-id/BLU436-SMTP3324F13C3791725A65B862F2770@phx.gbl][ERROR:  could not find RelOptInfo for given relids]]                                                                    | [[http://git.postgresql.org/pg/commitdiff/6af9ee4c8c8f31cbf2e76166d1d9868876f60aea][commit]] | 2015-08-03 |
 | [[http://www.postgresql.org/message-id/877fp8uwg5.fsf@credativ.de][FailedAssertion("!(!bms_is_empty(phinfo->ph_eval_at))", File: "analyzejoins.c", Line: 474)]]                            | [[http://git.postgresql.org/pg/commitdiff/de0227d8aef18c1013b26ab193e48a5122435154][commit]] | 2015-08-06 |
-| [[http://www.postgresql.org/message-id/87oaijtu9b.fsf@credativ.de][ERROR:  too late to create a new PlaceHolderInfo]]                                                                      |        | 2015-08-07 |
+| [[http://www.postgresql.org/message-id/87oaijtu9b.fsf@credativ.de][ERROR:  too late to create a new PlaceHolderInfo]]                                                                      | [[http://git.postgresql.org/pg/commitdiff/89db83922a7f8ba223e233e262004b1745ece75d][commit]] | 2015-08-07 |
 |                                                                                                                       |        |            |
