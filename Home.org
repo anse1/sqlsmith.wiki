@@ -1,3 +1,6 @@
+* Score list
+
+When you find bugs using sqlsmith, don't hesitate to update the score list!
 
 | finding/discussion                                                                                                    | status |       when |
 |-----------------------------------------------------------------------------------------------------------------------+--------+------------|
@@ -19,3 +22,6 @@
 | Crash in regexp compiler in memory-starved server                                                                     | [[http://git.postgresql.org/pg/commitdiff/8a0258c31808c514755e3bba03cb052084c4887c][commit]] | 2015-08-10 |
 | [[http://www.postgresql.org/message-id/87d1xdey0o.fsf@ex.ansel.ydns.eu][FailedAssertion("!(pointer != ((void *)0))", File: "mcxt.c", Line: 1002)]]                                              | [[http://git.postgresql.org/pg/commitdiff/ba51774d87a2a0402628f7bd68295c0b2913cc25][commit]] | 2015-09-20 |
 | [[http://www.postgresql.org/message-id/87fuzftqg5.fsf@ex.ansel.ydns.eu][Failed to generate plan on lateral subqueries]]                                                                         | [[http://git.postgresql.org/pg/commitdiff/acfcd45cacb6df23edba4cb3753a2be594238a99][commit]] | 2015-12-06 |
+| [[http://www.postgresql.org/message-id/87bn9nh2ny.fsf@credativ.de][Failing assertions in spgtextproc.c]]                                                                                   | [[http://git.postgresql.org/pg/commitdiff/7157fe80f42476db249e062b4f6eef6a3994b234][commit]] | 2015-12-18 |
+| [[http://www.postgresql.org/message-id/87y4c6crt9.fsf@credativ.de][NULL-Pointer dereference in binary_upgrade_create_empty_extension]]                                                     | [[http://git.postgresql.org/pg/commitdiff/939d10cd8711fdeb7f0ff62c9c6b08e3eddbba3e][commit]] | 2016-01-03 |
+
