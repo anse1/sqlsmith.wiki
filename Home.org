@@ -1,3 +1,11 @@
+
+* Tips for bug hunting
+
+Some tools are helpful to accelerate bug hunting with sqlsmith or
+allow more classes of bugs to be detected.
+
+- [[http://www.nongnu.org/failmalloc/][libfailmalloc]] allows faster detection of bugs in out-of-memory situations
+
 * Score list
 
 When you find bugs using sqlsmith, don't hesitate to update the score list!
