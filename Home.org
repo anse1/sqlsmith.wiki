@@ -1,10 +1,7 @@
-
 * Tips for bug hunting
 
-Some tools are helpful to accelerate bug hunting with sqlsmith or
-allow more classes of bugs to be detected.
-
-- [[http://www.nongnu.org/failmalloc/][libfailmalloc]] allows faster detection of bugs in out-of-memory situations
+- Use [[http://www.nongnu.org/failmalloc/][libfailmalloc]] to hunt out-of-memory bugs
+- Starting the postmaster with =-T= makes it stop processes on a crash instead of doing a crash recovery
 
 * Score list
 
