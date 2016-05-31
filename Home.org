@@ -1,3 +1,5 @@
+[[logo.png]]
+
 * Tips for bug hunting
 
 - Use [[http://www.nongnu.org/failmalloc/][libfailmalloc]] to hunt out-of-memory bugs
