@@ -2,6 +2,7 @@
 
 * Tips for bug hunting
 
+- The =regression= database left behind by =make installcheck= is a good candidate to run against
 - Use [[http://www.nongnu.org/failmalloc/][libfailmalloc]] to hunt out-of-memory bugs
 - Starting the postmaster with =-T= makes it stop processes on a crash instead of doing a crash recovery
 
