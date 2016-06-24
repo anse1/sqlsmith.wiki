@@ -1,5 +1,3 @@
-[[logo.png]]
-
 * PostgreSQL
 ** Tips for bug hunting
 
@@ -48,8 +46,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 
 * SQLite3
 ** Score list
-| finding/discussion                                                                      | status |       when |
-|-----------------------------------------------------------------------------------------+--------+------------|
-| whereLoopFindLesser: Assertion `p->rSetup>=pTemplate->rSetup' failed                    |        | 2016-06-23 |
-| applyNumericAffinity: Assertion `(pRec->flags & (0x0002¦0x0004¦0x0008))==0x0002' failed |        | 2016-06-23 |
-
+| finding/discussion                                                                         | status |       when |
+|--------------------------------------------------------------------------------------------+--------+------------|
+| whereLoopFindLesser: Assertion `p->rSetup>=pTemplate->rSetup' failed                       |        | 2016-06-23 |
+| applyNumericAffinity: Assertion `(pRec->flags & (0x0002¦0x0004¦0x0008))==0x0002' failed    |        | 2016-06-23 |
+| sqlite3ExprCacheStore: Assertion `pParse->db->mallocFailed ¦¦ cacheIsValid(pParse)' failed |        | 2016-06-24 |
