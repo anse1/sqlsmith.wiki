@@ -1,12 +1,13 @@
 [[logo.png]]
 
-* Tips for bug hunting
+* PostgreSQL
+** Tips for bug hunting
 
 - The =regression= database left behind by postgres' =make installcheck= is a good candidate to run against
 - Use [[http://www.nongnu.org/failmalloc/][libfailmalloc]] to hunt out-of-memory bugs
 - Starting the postmaster with =-T= makes it stop processes on a crash instead of doing a crash recovery
 
-* Score list
+** Score list
 
 When you find bugs using sqlsmith, don't hesitate to update the score list!
 
@@ -44,3 +45,11 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87h9d7pwf4.fsf@credativ.de][Failed assertion in postgres_fdw/deparse.c:1116]]                                                                       | [[http://git.postgresql.org/pg/commitdiff/131c7e70b4596027992a2f72bfd3765f0fff1b7c][commit]] | 2016-06-05 |
 | [[https://www.postgresql.org/message-id/87ziqno56m.fsf@credativ.de][ERRORs due to missing parallel unsafety tagging]]                                                                       | [[http://git.postgresql.org/pg/commitdiff/c7a25c242ffa29810adc2b5320ec7542fe2928bd][commit]] | 2016-06-14 |
 | [[https://www.postgresql.org/message-id/874m8nn0hv.fsf@elite.ansel.ydns.eu][OOM crash in plpgsql_extra_checks_check_hook]]                                                                          | [[http://git.postgresql.org/pg/commitdiff/1fe1204e87c467221277d1789f1a530a27e15bd2][commit]] | 2016-06-20 |
+
+* SQLite3
+** Score list
+| finding/discussion                                                                      | status |       when |
+|-----------------------------------------------------------------------------------------+--------+------------|
+| whereLoopFindLesser: Assertion `p->rSetup>=pTemplate->rSetup' failed                    |        | 2016-06-23 |
+| applyNumericAffinity: Assertion `(pRec->flags & (0x0002¦0x0004¦0x0008))==0x0002' failed |        | 2016-06-23 |
+
