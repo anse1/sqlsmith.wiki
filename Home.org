@@ -43,6 +43,9 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87h9d7pwf4.fsf@credativ.de][Failed assertion in postgres_fdw/deparse.c:1116]]                                                                       | [[http://git.postgresql.org/pg/commitdiff/131c7e70b4596027992a2f72bfd3765f0fff1b7c][commit]]                 | 2016-06-05 |
 | [[https://www.postgresql.org/message-id/87ziqno56m.fsf@credativ.de][ERRORs due to missing parallel unsafety tagging]]                                                                       | [[http://git.postgresql.org/pg/commitdiff/c7a25c242ffa29810adc2b5320ec7542fe2928bd][commit]]                 | 2016-06-14 |
 | [[https://www.postgresql.org/message-id/874m8nn0hv.fsf@elite.ansel.ydns.eu][OOM crash in plpgsql_extra_checks_check_hook]]                                                                          | [[http://git.postgresql.org/pg/commitdiff/1fe1204e87c467221277d1789f1a530a27e15bd2][commit]]                 | 2016-06-20 |
+| [[https://www.postgresql.org/message-id/874m89rw7x.fsf@credativ.de][Failed to generate CTE plan]]                                                                                           | [[http://git.postgresql.org/pg/commitdiff/7b67a0a49c19a566ee735f3b156677dab11bd902][commit]]                 | 2016-07-01 |
+| [[https://www.postgresql.org/message-id/87r3bes70d.fsf@credativ.de][Crash in Hot Standby]]                                                                                                  | [[http://git.postgresql.org/pg/commitdiff/4f9f495889d3d410195c9891b58228727b340189][commit]]                 | 2016-07-01 |
+| [[https://www.postgresql.org/message-id/87d1md1xji.fsf@credativ.de][NULL-pointer dereference on close_ps(NaN)]]                                                                             |                        | 2016-07-16 |
 
 * SQLite3
 ** Score list
