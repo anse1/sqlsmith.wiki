@@ -46,6 +46,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/874m89rw7x.fsf@credativ.de][Failed to generate CTE plan]]                                                                                           | [[http://git.postgresql.org/pg/commitdiff/7b67a0a49c19a566ee735f3b156677dab11bd902][commit]]                 | 2016-07-01 |
 | [[https://www.postgresql.org/message-id/87r3bes70d.fsf@credativ.de][Crash in Hot Standby]]                                                                                                  | [[http://git.postgresql.org/pg/commitdiff/4f9f495889d3d410195c9891b58228727b340189][commit]]                 | 2016-07-01 |
 | [[https://www.postgresql.org/message-id/87d1md1xji.fsf@credativ.de][NULL-pointer dereference on close_ps(NaN)]]                                                                             | [[http://git.postgresql.org/pg/commitdiff/278148907a971ec7fa4ffb24248103d8012155d2][commit]]                 | 2016-07-16 |
+| [[https://www.postgresql.org/message-id/87mvktojme.fsf@credativ.de][FailedAssertion("!(XLogCtl->Insert.exclusiveBackup)", File: "xlog.c", Line: 10200)]]                                    |                        | 2016-08-03 |
+| [[https://www.postgresql.org/message-id/87invhoj6e.fsf@credativ.de][FailedAssertion("!(k == indices_count)", File: "tsvector_op.c", Line: 511)]]                                            |                        | 2016-08-03 |
 
 * SQLite3
 ** Score list
