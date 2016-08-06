@@ -47,7 +47,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87r3bes70d.fsf@credativ.de][Crash in Hot Standby]]                                                                                                  | [[http://git.postgresql.org/pg/commitdiff/4f9f495889d3d410195c9891b58228727b340189][commit]]                 | 2016-07-01 |
 | [[https://www.postgresql.org/message-id/87d1md1xji.fsf@credativ.de][NULL-pointer dereference on close_ps(NaN)]]                                                                             | [[http://git.postgresql.org/pg/commitdiff/278148907a971ec7fa4ffb24248103d8012155d2][commit]]                 | 2016-07-16 |
 | [[https://www.postgresql.org/message-id/87mvktojme.fsf@credativ.de][FailedAssertion("!(XLogCtl->Insert.exclusiveBackup)", File: "xlog.c", Line: 10200)]]                                    |                        | 2016-08-03 |
-| [[https://www.postgresql.org/message-id/87invhoj6e.fsf@credativ.de][FailedAssertion("!(k == indices_count)", File: "tsvector_op.c", Line: 511)]]                                            |                        | 2016-08-03 |
+| [[https://www.postgresql.org/message-id/87invhoj6e.fsf@credativ.de][FailedAssertion("!(k == indices_count)", File: "tsvector_op.c", Line: 511)]]                                            | [[http://git.postgresql.org/pg/commitdiff/c50d192ce33c10fa06411306f8644b4f47ce9a06][commit]],  [[http://git.postgresql.org/pg/commitdiff/f10eab73df2b94c860dea4a906c54e3c903f42e2][commit]]        | 2016-08-03 |
+| [[https://www.postgresql.org/message-id/87vazemeda.fsf@credativ.de][Crash in GetOldestSnapshot()]]                                                                                          |                        | 2016-08-06 |
 
 * SQLite3
 ** Score list
