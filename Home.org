@@ -51,6 +51,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87invhoj6e.fsf@credativ.de][FailedAssertion("!(k == indices_count)", File: "tsvector_op.c", Line: 511)]]                                            | [[http://git.postgresql.org/pg/commitdiff/c50d192ce33c10fa06411306f8644b4f47ce9a06][commit]],  [[http://git.postgresql.org/pg/commitdiff/f10eab73df2b94c860dea4a906c54e3c903f42e2][commit]]        | 2016-08-03 |
 | [[https://www.postgresql.org/message-id/87vazemeda.fsf@credativ.de][Crash in GetOldestSnapshot()]]                                                                                          | [[http://git.postgresql.org/pg/commitdiff/07a601eedab7c5fa4d62055fa3efacef2f38e446][commit]]                 | 2016-08-06 |
 | [[https://www.postgresql.org/message-id/87y448l3ag.fsf@credativ.de][Crash in pg_get_viewdef_name_ext()]]                                                                                    | [[http://git.postgresql.org/pg/commitdiff/8a8c6b53810026641a1e12f60f873a7bd3cea5e3][commit]]                 | 2016-08-06 |
+| [[https://www.postgresql.org/message-id/87oa45qfwq.fsf@credativ.de][Failed assertion in numeric aggregate]]                                                                                 | [[http://git.postgresql.org/pg/commitdiff/600dc4c0da3b8c094ccc1ae75b47c8320898c714][commit]]                 | 2016-09-04 |
+| [[https://www.postgresql.org/message-id/87d1j2zqtz.fsf@credativ.de][Infinite recursion in bitshift]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/32fdf42cf546f613aab9ca98935c40a046187fa9][commit]]                 | 2016-10-15 |
 
 * SQLite3
 ** Score list
