@@ -55,6 +55,11 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87d1j2zqtz.fsf@credativ.de][Infinite recursion in bitshift]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/32fdf42cf546f613aab9ca98935c40a046187fa9][commit]]                 | 2016-10-15 |
 | [[https://www.postgresql.org/message-id/8760oasf2y.fsf@credativ.de][Backend stuck in tsquery_rewrite]]                                                                                      | [[http://git.postgresql.org/pg/commitdiff/24ebc444c61306f50777f674544e8559e765ad81][commit]], [[http://git.postgresql.org/pg/commitdiff/5ec81aceec8cc5a0edcc4609ee8edbc43a47e878][commit]]         | 2016-10-30 |
 
+* PostgreSQL extensions
+** Score list
+| Extension | finding/discussion                                                              | status |       when |
+|-----------|---------------------------------------------------------------------------------+--------+------------|
+| [[https://github.com/dalibo.pg_qualstats][pg_qualstats]] | [[https://github.com/dalibo/pg_qualstats/issues/5][Segfault when qual on view using expressions]]| [[https://github.com/dalibo/pg_qualstats/commit/e0ddf700f4e3f7e3da0320c62a7d89c2378798fb][commit]] | 2016-05-31 |
 * SQLite3
 ** Score list
 | finding/discussion                                                                         | status |       when |
