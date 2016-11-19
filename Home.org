@@ -54,6 +54,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87oa45qfwq.fsf@credativ.de][Failed assertion in numeric aggregate]]                                                                                 | [[http://git.postgresql.org/pg/commitdiff/600dc4c0da3b8c094ccc1ae75b47c8320898c714][commit]]                 | 2016-09-04 |
 | [[https://www.postgresql.org/message-id/87d1j2zqtz.fsf@credativ.de][Infinite recursion in bitshift]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/32fdf42cf546f613aab9ca98935c40a046187fa9][commit]]                 | 2016-10-15 |
 | [[https://www.postgresql.org/message-id/8760oasf2y.fsf@credativ.de][Backend stuck in tsquery_rewrite]]                                                                                      | [[http://git.postgresql.org/pg/commitdiff/24ebc444c61306f50777f674544e8559e765ad81][commit]], [[http://git.postgresql.org/pg/commitdiff/5ec81aceec8cc5a0edcc4609ee8edbc43a47e878][commit]]         | 2016-10-30 |
+| [[https://www.postgresql.org/message-id/871sy78wno.fsf@credativ.de][Crash on GUC serialization]]                                                                                            | [[http://git.postgresql.org/pg/commitdiff/13671b4b22ae4bd345c62e7c0b41d717b8a2e19b][commit]]                 | 2016-11-19 |
 
 * PostgreSQL extensions
 ** Score list
