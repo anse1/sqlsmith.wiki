@@ -60,6 +60,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/874m2w4k5d.fsf@ex.ansel.ydns.eu][Failed assertion in parallel worker in ExecInitSubPlan]]                                                                | [[http://git.postgresql.org/pg/commitdiff/ab77a5a4561fad847af4a101a29c922c66449870][commit]]                 | 2016-11-24 |
 | [[https://www.postgresql.org/message-id/877f7i2hmf.fsf@credativ.de][Failed assertion in _hash_splitbucket_guts]]                                                                            |                        | 2016-12-02 |
 | [[https://www.postgresql.org/message-id/87k2be16n5.fsf@credativ.de][Crash in gather_readnext]]                                                                                              | [[http://git.postgresql.org/pg/commitdiff/06fa6670fb6bf430739cb1f69d28429a0e24851f][commit]]                 | 2016-12-05 |
+| [[https://www.postgresql.org/message-id/8737i01dew.fsf@credativ.de][Crash in tsquery_rewrite/QTNBinary]]                                                                                    |                        | 2016-12-07 |
+
 
 * PostgreSQL extensions
 ** Score list
