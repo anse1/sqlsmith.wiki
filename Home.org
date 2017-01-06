@@ -61,7 +61,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/877f7i2hmf.fsf@credativ.de][Failed assertion in _hash_splitbucket_guts]]                                                                            | [[http://git.postgresql.org/pg/commitdiff/2f4193c3509a822c55cc0eae77e7788806d9b022][commit]]                 | 2016-12-02 |
 | [[https://www.postgresql.org/message-id/87k2be16n5.fsf@credativ.de][Crash in gather_readnext]]                                                                                              | [[http://git.postgresql.org/pg/commitdiff/06fa6670fb6bf430739cb1f69d28429a0e24851f][commit]]                 | 2016-12-05 |
 | [[https://www.postgresql.org/message-id/8737i01dew.fsf@credativ.de][Crash in tsquery_rewrite/QTNBinary]]                                                                                    | [[http://git.postgresql.org/pg/commitdiff/89fcea1ace40bc025beea2758a80bcd56a319a6f][commit]]                 | 2016-12-07 |
-| [[https://www.postgresql.org/message-id/877f6lw0gs.fsf@ansel.ydns.eu][Crash reading pg_stat_activity]]                                                                                        |                        | 2016-12-28 |
+| [[https://www.postgresql.org/message-id/877f6lw0gs.fsf@ansel.ydns.eu][Crash reading pg_stat_activity]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/175ff6598e014b2fe84c06fa443161294fc2eed0][commit]]                 | 2016-12-28 |
 
 * PostgreSQL extensions
 ** Score list
