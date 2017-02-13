@@ -76,3 +76,9 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | whereLoopFindLesser: Assertion `p->rSetup>=pTemplate->rSetup' failed                       | [[https://www.sqlite.org/src/info/f81050859170c870][commit]] | 2016-06-23 |
 | applyNumericAffinity: Assertion `(pRec->flags & (0x0002¦0x0004¦0x0008))==0x0002' failed    | [[https://www.sqlite.org/src/info/507014e4c7a70cd0][commit]] | 2016-06-23 |
 | sqlite3ExprCacheStore: Assertion `pParse->db->mallocFailed ¦¦ cacheIsValid(pParse)' failed |        | 2016-06-24 |
+* MonetDB (via [[https://github.com/tangloner/ssmonetdb][ssmonetdb]])
+| bugzilla                                                         |       date |
+|------------------------------------------------------------------+------------|
+| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6080][6080: problem in the deadcode optimizer]]                          | 2016-10-20 |
+| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6177][6177: problem in the deadcode optimizer]]                          | 2016-12-24 |
+| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6213][6213: problem with select push down on sub relations with unions]] | 2017-02-12 |
