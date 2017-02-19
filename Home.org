@@ -83,3 +83,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6080][6080: problem in the deadcode optimizer]]                          | 2016-10-20 |
 | [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6177][6177: problem in the deadcode optimizer]]                          | 2016-12-24 |
 | [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6213][6213: problem with select push down on sub relations with unions]] | 2017-02-12 |
+| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6216][6216: Assertion raised]]                                           | 2017-02-16 |
+| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6217][6217: Segfault in rel_optimizer]]                                  | 2017-02-16 |
+| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6219][6219: Segfault in rel_optimizer]]                                  | 2017-02-19 |
+
