@@ -63,6 +63,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/8737i01dew.fsf@credativ.de][Crash in tsquery_rewrite/QTNBinary]]                                                                                    | [[http://git.postgresql.org/pg/commitdiff/89fcea1ace40bc025beea2758a80bcd56a319a6f][commit]]                 | 2016-12-07 |
 | [[https://www.postgresql.org/message-id/877f6lw0gs.fsf@ansel.ydns.eu][Crash reading pg_stat_activity]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/175ff6598e014b2fe84c06fa443161294fc2eed0][commit]]                 | 2016-12-28 |
 | [[https://www.postgresql.org/message-id/878tq6vja6.fsf@ansel.ydns.eu][Failed assertion in make_restrictinfo]]                                                                                 | [[http://git.postgresql.org/pg/commitdiff/d479e37e3d][commit]]                 | 2017-01-19 |
+| [[https://www.postgresql.org/message-id/87o9wo8o0j.fsf@credativ.de][Failed assertion in _hash_kill_items/MarkBufferDirtyHint]]                                                              |                        | 2017-03-26 |
 
 * PostgreSQL extensions
 ** Score list
@@ -78,12 +79,22 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | sqlite3ExprCacheStore: Assertion `pParse->db->mallocFailed ¦¦ cacheIsValid(pParse)' failed |        | 2016-06-24 |
 * MonetDB (via [[https://github.com/tangloner/ssmonetdb][ssmonetdb]])
 ** Score list
-| bugzilla                                                         |       date |
-|------------------------------------------------------------------+------------|
-| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6080][6080: problem in the deadcode optimizer]]                          | 2016-10-20 |
-| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6177][6177: problem in the deadcode optimizer]]                          | 2016-12-24 |
-| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6213][6213: problem with select push down on sub relations with unions]] | 2017-02-12 |
-| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6216][6216: Assertion raised]]                                           | 2017-02-16 |
-| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6217][6217: Segfault in rel_optimizer]]                                  | 2017-02-16 |
-| [[https://www.monetdb.org/bugzilla/show_bug.cgi?id%3D6219][6219: Segfault in rel_optimizer]]                                  | 2017-02-19 |
+| bugzilla                                                                           | date                |
+|------------------------------------------------------------------------------------+---------------------|
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6075][6075: gdk_calc.c:13113: BATcalcifthenelse_intern: Assertion `col2 != NULL' failed.]] | 2016-12-21 13:06:59 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6076][6076: rel_optimizer.c:5426: rel_push_project_up: Assertion `e' failed.]]             | 2016-12-21 13:08:00 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6077][6077: mserver5: rel_optimizer.c:5444: rel_push_project_up: Assertion `e' failed.]]   | 2016-12-21 13:08:02 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6078][6078: rel_bin.c:2402: rel2bin_project: Assertion `0' failed.]]                       | 2016-12-21 13:07:27 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6080][6080: mserver5: rel_bin.c:2391: rel2bin_project: Assertion `0' failed.]]             | 2017-03-03 10:24:46 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6081][6081: Segmentation fault (core dumped)]]                                             | 2017-03-03 10:24:55 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6177][6177: Server crashes]]                                                               | 2017-03-03 10:24:07 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6213][6213: SQLsmith causes server to crash]]                                              | 2017-03-03 10:25:00 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6215][6215: Bulk operators missing]]                                                       | 2017-02-16 11:10:40 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6216][6216: Assertion raised (sqlsmith)]]                                                  | 2017-03-15 11:14:38 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6217][6217: Segfault in rel_optimizer (sqlsmith)]]                                         | 2017-03-03 10:24:08 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6219][6219: Crash in rel_optimizer (sqlsmith)]]                                            | 2017-03-02 14:22:53 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6220][6220: Segfault in sql_ref_inc (sqlsmith)]]                                           | 2017-03-15 11:16:11 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6242][6242: Crash on rel_reduce_groupby_exps (sqlsmith)]]                                  | 2017-03-15 14:53:14 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6247][6247: Type analysis issue (sqlsmith)]]                                               | 2017-03-22 19:37:05 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6249][6249: DEFAULT in row-values missing (sqlsmith)]]                                     | 2017-03-22 15:32:26 |
 
