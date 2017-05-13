@@ -100,3 +100,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6242][6242: Crash on rel_reduce_groupby_exps (sqlsmith)]]                                  | 2017-03-15 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6247][6247: Type analysis issue (sqlsmith)]]                                               | 2017-03-22 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6249][6249: DEFAULT in row-values missing (sqlsmith)]]                                     | 2017-03-22 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6300][6300: Protect against missing BATs (sqlsmith)]]                                      | 2017-05-11 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6310][6310: Name resolution error (sqlsmith)]]                                             | 2017-05-13 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6312][6312: Object not found in LIMIT clause (sqlsmith)]]                                  | 2017-05-13 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6313][6313: Null type resolution in disjunction fails (sqlsmith)]]                         | 2017-05-13 |
