@@ -66,7 +66,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87o9wo8o0j.fsf@credativ.de][Failed assertion in _hash_kill_items/MarkBufferDirtyHint]]                                                              | [[http://git.postgresql.org/pg/commitdiff/93cd7684ee][commit]]                 | 2017-03-26 |
 | [[https://www.postgresql.org/message-id/87h92g83t3.fsf@credativ.de][Unpinning error in parallel worker]]                                                                                    | [[http://git.postgresql.org/pg/commitdiff/fddf45b380][commit]]                 | 2017-03-26 |
 | [[https://www.postgresql.org/message-id/87inmf5rdx.fsf@credativ.de][Planner crash on foreign table join]]                                                                                   | [[http://git.postgresql.org/pg/commitdiff/eef8c0069e4d5eea2e52965ce3eb018b5a594fd6][commit]]                 | 2017-04-08 |
-| [[https://www.postgresql.org/message-id/87tw5x4vcu.fsf@credativ.de][ERROR: badly formatted node string "RESTRICTINFO...]]                                                                   |                        | 2017-04-09 |
+| [[https://www.postgresql.org/message-id/87tw5x4vcu.fsf@credativ.de][ERROR: badly formatted node string "RESTRICTINFO...]]                                                                   | [[http://git.postgresql.org/pg/commitdiff/88e902b769e180a232013e265ff9fd582dde125b][commit]]                 | 2017-04-09 |
 
 * PostgreSQL extensions
 ** Score list
@@ -104,3 +104,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6310][6310: Name resolution error (sqlsmith)]]                                             | 2017-05-13 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6312][6312: Object not found in LIMIT clause (sqlsmith)]]                                  | 2017-05-13 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6313][6313: Null type resolution in disjunction fails (sqlsmith)]]                         | 2017-05-13 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6314][6314: Lateral crash report (sqlsmith)]]                                              | 2017-05-14 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6315][6315: Exist operator on type bigint missing (sqlsmith)]]                             | 2017-05-14 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6316][6316: Coalesc and limit error (sqlsmith)]]                                           | 2017-05-14 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6319][6319: Server crash on LATERAL (sqlsmith)]]                                           | 2017-05-31 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6322][6322: Crash on disjunction with LIMIT (sqlsmith)]]                                   | 2017-06-07 |
