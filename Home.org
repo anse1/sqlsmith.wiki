@@ -111,3 +111,5 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6316][6316: Coalesc and limit error (sqlsmith)]]                                           | 2017-05-14 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6319][6319: Server crash on LATERAL (sqlsmith)]]                                           | 2017-05-31 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6322][6322: Crash on disjunction with LIMIT (sqlsmith)]]                                   | 2017-06-07 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6344][6344: Spurious errors and assertions (SQLsmith)]]                                    | 2017-07-12 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6352][6352: Scope resolution problem (sqlsmith)]]                                          | 2017-07-28 |
