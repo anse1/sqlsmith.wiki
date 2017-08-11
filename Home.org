@@ -74,6 +74,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 |--------------+------------------------------------------------+--------+------------|
 | [[https://github.com/dalibo/pg_qualstats][pg_qualstats]] | [[https://github.com/dalibo/pg_qualstats/issues/5][Segfault when qual on view using expressions]]   | [[https://github.com/dalibo/pg_qualstats/commit/e0ddf700f4e3f7e3da0320c62a7d89c2378798fb][commit]] | 2016-05-31 |
 | [[https://github.com/ChristophBerg/postgresql-unit][unit]]         | Crash when unit_reset() runs into an OOM error | [[https://github.com/ChristophBerg/postgresql-unit/commit/25d23803180c8d60dbf586329b6c57fb58d1e639][commit]] | 2017-06-13 |
+| [[https://github.com/ChristophBerg/pg_dirtyread][pg_dirtyread]] | [[https://github.com/ChristophBerg/pg_dirtyread/issues/2][Failed assertion on hot standby]]                | [[https://github.com/ChristophBerg/pg_dirtyread/commit/fdaa40dcd04d5325cfc5b7015d124603aa5caf2f][commit]] | 2017-08-05 |
 
 * SQLite3
 ** Score list
