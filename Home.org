@@ -67,6 +67,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87h92g83t3.fsf@credativ.de][Unpinning error in parallel worker]]                                                                                    | [[http://git.postgresql.org/pg/commitdiff/fddf45b380][commit]]                 | 2017-03-26 |
 | [[https://www.postgresql.org/message-id/87inmf5rdx.fsf@credativ.de][Planner crash on foreign table join]]                                                                                   | [[http://git.postgresql.org/pg/commitdiff/eef8c0069e4d5eea2e52965ce3eb018b5a594fd6][commit]]                 | 2017-04-08 |
 | [[https://www.postgresql.org/message-id/87tw5x4vcu.fsf@credativ.de][ERROR: badly formatted node string "RESTRICTINFO...]]                                                                   | [[http://git.postgresql.org/pg/commitdiff/88e902b769e180a232013e265ff9fd582dde125b][commit]]                 | 2017-04-09 |
+| [[https://www.postgresql.org/message-id/877ey7bmun.fsf@ansel.ydns.eu][FailedAssertion("!(portal->cleanup == ((void *)0))", File: "portalmem.c", Line: 846)]]                                  | [[http://git.postgresql.org/pg/commitdiff/5b6289c1e07dc45f09c3169a189e60d2fcaec2b3][commit]]                 | 2017-08-13 |
 
 * PostgreSQL extensions
 ** Score list
