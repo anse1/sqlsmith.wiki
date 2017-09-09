@@ -77,6 +77,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://github.com/ChristophBerg/postgresql-unit][unit]]         | Crash when unit_reset() runs into an OOM error | [[https://github.com/ChristophBerg/postgresql-unit/commit/25d23803180c8d60dbf586329b6c57fb58d1e639][commit]] | 2017-06-13 |
 | [[https://github.com/ChristophBerg/pg_dirtyread][pg_dirtyread]] | [[https://github.com/ChristophBerg/pg_dirtyread/issues/2][Failed assertion on hot standby]]                | [[https://github.com/ChristophBerg/pg_dirtyread/commit/fdaa40dcd04d5325cfc5b7015d124603aa5caf2f][commit]] | 2017-08-05 |
 | [[https://github.com/orafce/orafce][orafce]]       | [[https://github.com/orafce/orafce/issues/59][Crashes due to insufficent argument checking]]   | [[https://github.com/orafce/orafce/commit/6b89c07a00a92bd9c2f674b15797b3baba4482f7][commit]] | 2017-08-27 |
+| [[https://github.com/dalibo/powa-archivist][powa]]         | [[https://github.com/dalibo/powa-archivist/issues/10][Crash on pg_reload_conf()]]                      |        | 2017-09-10 |
 
 * SQLite3
 ** Score list
