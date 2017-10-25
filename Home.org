@@ -70,6 +70,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/877ey7bmun.fsf@ansel.ydns.eu][FailedAssertion("!(portal->cleanup == ((void *)0))", File: "portalmem.c", Line: 846)]]                                  | [[http://git.postgresql.org/pg/commitdiff/5b6289c1e07dc45f09c3169a189e60d2fcaec2b3][commit]]                 | 2017-08-13 |
 | [[https://www.postgresql.org/message-id/874ls2vrnx.fsf@ansel.ydns.eu][Failed assertion in initsplan.c]]                                                                                       | [[http://git.postgresql.org/pg/commitdiff/57eebca03a9eb61eb18f8ea9db94775653f797d1][commit]]                 | 2017-09-16 |
 | [[https://www.postgresql.org/message-id/87h8vhtgj2.fsf@ansel.ydns.eu][stuck spinlock in pg_stat_get_wal_receiver after OOM]]                                                                  | [[http://git.postgresql.org/pg/commitdiff/89e434b59caffeeeb7478653c74ad5d7a50d2e96][commit]]                 | 2017-10-02 |
+| [[https://www.postgresql.org/message-id/87r2tvt9f1.fsf@ansel.ydns.eu][Failed assertion in adjust_appendrel_attrs_mutator]]                                                                    | [[http://git.postgresql.org/pg/commitdiff/896eb5efbdcea5df12e7a464ae9c23dd1e25abd2][commit]]                 | 2017-10-22 |
 
 * Libraries and extensions
 ** Score list
