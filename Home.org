@@ -134,3 +134,9 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6427][6427: Assertion error in eq_typeswitchloop (sqlsmith)]]                              | 2017-10-17 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6430][6430: Assertion raised in another eq_typeswitch error (sqlsmith)]]                   | 2017-10-17 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6432][6432: Assertion error in exp_bin (sqlsmith)]]                                        | 2017-10-18 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6449][6449: Assertion error in rel_dce_refs (sqlsmith)]]                                   | 2017-10-29 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6450][6450: Assertion error in exp_bin (sqlsmith)]]                                        | 2017-10-30 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6451][6451: Assertion error in sql_ref_dec (sqlsmith)]]                                    | 2017-11-01 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6453][6453: Assertion error  in rel_rename_exps (sqlsmith)]]                               | 2017-11-01 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6455][6455: Assertion error in rel_apply_rewrite (sqlsmith)]]                              | 2017-11-01 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6459][6459: Assertion error in exp_bin (sqlsmith)]]                                        | 2017-11-08 |
