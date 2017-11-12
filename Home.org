@@ -71,6 +71,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/874ls2vrnx.fsf@ansel.ydns.eu][Failed assertion in initsplan.c]]                                                                                       | [[http://git.postgresql.org/pg/commitdiff/57eebca03a9eb61eb18f8ea9db94775653f797d1][commit]]                 | 2017-09-16 |
 | [[https://www.postgresql.org/message-id/87h8vhtgj2.fsf@ansel.ydns.eu][stuck spinlock in pg_stat_get_wal_receiver after OOM]]                                                                  | [[http://git.postgresql.org/pg/commitdiff/89e434b59caffeeeb7478653c74ad5d7a50d2e96][commit]]                 | 2017-10-02 |
 | [[https://www.postgresql.org/message-id/87r2tvt9f1.fsf@ansel.ydns.eu][Failed assertion in adjust_appendrel_attrs_mutator]]                                                                    | [[http://git.postgresql.org/pg/commitdiff/896eb5efbdcea5df12e7a464ae9c23dd1e25abd2][commit]]                 | 2017-10-22 |
+| [[https://www.postgresql.org/message-id/878tfcsp1t.fsf@ansel.ydns.eu][pg_control_checkpoint() returning invalid tuples]]                                                                      |                        | 2017-11-11 |
+| [[https://www.postgresql.org/message-id/871sl4sdrv.fsf@ansel.ydns.eu][insufficient argument checking in satisfies_hash_partition()]]                                                          |                        | 2017-11-11 |
 
 * Libraries and extensions
 ** Score list
