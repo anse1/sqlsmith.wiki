@@ -71,8 +71,9 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/874ls2vrnx.fsf@ansel.ydns.eu][Failed assertion in initsplan.c]]                                                                                       | [[http://git.postgresql.org/pg/commitdiff/57eebca03a9eb61eb18f8ea9db94775653f797d1][commit]]                 | 2017-09-16 |
 | [[https://www.postgresql.org/message-id/87h8vhtgj2.fsf@ansel.ydns.eu][stuck spinlock in pg_stat_get_wal_receiver after OOM]]                                                                  | [[http://git.postgresql.org/pg/commitdiff/89e434b59caffeeeb7478653c74ad5d7a50d2e96][commit]]                 | 2017-10-02 |
 | [[https://www.postgresql.org/message-id/87r2tvt9f1.fsf@ansel.ydns.eu][Failed assertion in adjust_appendrel_attrs_mutator]]                                                                    | [[http://git.postgresql.org/pg/commitdiff/896eb5efbdcea5df12e7a464ae9c23dd1e25abd2][commit]]                 | 2017-10-22 |
-| [[https://www.postgresql.org/message-id/878tfcsp1t.fsf@ansel.ydns.eu][pg_control_checkpoint() returning invalid tuples]]                                                                      |                        | 2017-11-11 |
-| [[https://www.postgresql.org/message-id/871sl4sdrv.fsf@ansel.ydns.eu][insufficient argument checking in satisfies_hash_partition()]]                                                          |                        | 2017-11-11 |
+| [[https://www.postgresql.org/message-id/878tfcsp1t.fsf@ansel.ydns.eu][pg_control_checkpoint() returning invalid tuples]]                                                                      | [[http://git.postgresql.org/pg/commitdiff/2ede45c3a49e484edfa143850d55eb32dba296de][commit]]                 | 2017-11-11 |
+| [[https://www.postgresql.org/message-id/871sl4sdrv.fsf@ansel.ydns.eu][insufficient argument checking in satisfies_hash_partition()]]                                                          | [[http://git.postgresql.org/pg/commitdiff/f3b0897a1213f46b4d3a99a7f8ef3a4b32e03572][commit]]                 | 2017-11-11 |
+| [[https://www.postgresql.org/message-id/87mv2ju6zx.fsf@ansel.ydns.eu][Parallel worker executor crash on master]]                                                                              |                        | 2017-12-15 |
 
 * Libraries and extensions
 ** Score list
@@ -142,3 +143,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6453][6453: Assertion error  in rel_rename_exps (sqlsmith)]]                               | 2017-11-01 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6455][6455: Assertion error in rel_apply_rewrite (sqlsmith)]]                              | 2017-11-01 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6459][6459: Assertion error in exp_bin (sqlsmith)]]                                        | 2017-11-08 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6472][6472: Assertion failure in rel_rename (Sqlsmith)]]                                   | 2017-12-14 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6474][6474: Assertion error in exp_bin (sqlsmith)]]                                        | 2017-11-22 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6477][6477: assertion eror rel_push_project_up (sqlsmith)]]                                | 2017-12-14 |
+| [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6480][6480: Segfault in mvc_find_subexp (sqlsmith)]]                                       | 2017-12-10 |
