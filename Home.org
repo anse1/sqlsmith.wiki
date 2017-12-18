@@ -73,7 +73,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87r2tvt9f1.fsf@ansel.ydns.eu][Failed assertion in adjust_appendrel_attrs_mutator]]                                                                    | [[http://git.postgresql.org/pg/commitdiff/896eb5efbdcea5df12e7a464ae9c23dd1e25abd2][commit]]                 | 2017-10-22 |
 | [[https://www.postgresql.org/message-id/878tfcsp1t.fsf@ansel.ydns.eu][pg_control_checkpoint() returning invalid tuples]]                                                                      | [[http://git.postgresql.org/pg/commitdiff/2ede45c3a49e484edfa143850d55eb32dba296de][commit]]                 | 2017-11-11 |
 | [[https://www.postgresql.org/message-id/871sl4sdrv.fsf@ansel.ydns.eu][insufficient argument checking in satisfies_hash_partition()]]                                                          | [[http://git.postgresql.org/pg/commitdiff/f3b0897a1213f46b4d3a99a7f8ef3a4b32e03572][commit]]                 | 2017-11-11 |
-| [[https://www.postgresql.org/message-id/87mv2ju6zx.fsf@ansel.ydns.eu][Parallel worker executor crash on master]]                                                                              |                        | 2017-12-15 |
+| [[https://www.postgresql.org/message-id/87mv2ju6zx.fsf@ansel.ydns.eu][Parallel worker executor crash on master]]                                                                              | [[http://git.postgresql.org/pg/commitdiff/fd7c0fa732d97a4b4ebb58730e6244ea30d0a618][commit]]                 | 2017-12-15 |
 
 * Libraries and extensions
 ** Score list
