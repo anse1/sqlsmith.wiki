@@ -80,6 +80,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/CAJGNTeOkdk%3DUVuMugmKL7M%3Dowgt4nNr1wjxMg1F%2BmHsXyLCzFA@mail.gmail.com][FailedAssertion on partprune]]                                                                                          | [[http://git.postgresql.org/pg/commitdiff/59ef49d26d2f8724d0788fea0774f786a22ca63d][commit]]                 | 2018-07-24 |
 | [[https://www.postgresql.org/message-id/87in4h98i0.fsf@ansel.ydns.eu][ERROR:  partition missing from subplans]]                                                                               | [[http://git.postgresql.org/pg/commitdiff/1eb9221585c25cad1a563bc3414f697dae3fbc8b][commit]]                 | 2018-08-11 |
 | [[https://www.postgresql.org/message-id/87va8g7vq0.fsf@ansel.ydns.eu][ERROR:  plan should not reference subplan's variable]]                                                                  | [[http://git.postgresql.org/pg/commitdiff/0ff8f521d40f271c57f29f0ca773981e4465b35b][commit]]                 | 2018-08-11 |
+| [[https://www.postgresql.org/message-id/CAJGNTeP=-6Gyqq5TN9OvYEydi7Fv1oGyYj650LGTnW44oAzYCg@mail.gmail.com][Assert failed in snprintf.c]]                                                                                           | [[http://git.postgresql.org/pg/commitdiff/3d0f68dd30612db8d8cf6529455a369ad121c521][commit]]                 | 2018-10-01 |
 
 * Libraries and extensions
 ** Score list
