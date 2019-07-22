@@ -82,7 +82,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87va8g7vq0.fsf@ansel.ydns.eu][ERROR:  plan should not reference subplan's variable]]                                                                  | [[http://git.postgresql.org/pg/commitdiff/0ff8f521d40f271c57f29f0ca773981e4465b35b][commit]]                 | 2018-08-11 |
 | [[https://www.postgresql.org/message-id/CAJGNTeP=-6Gyqq5TN9OvYEydi7Fv1oGyYj650LGTnW44oAzYCg@mail.gmail.com][Assert failed in snprintf.c]]                                                                                           | [[http://git.postgresql.org/pg/commitdiff/3d0f68dd30612db8d8cf6529455a369ad121c521][commit]]                 | 2018-10-01 |
 | [[https://www.postgresql.org/message-id/8736jdhbhc.fsf@ansel.ydns.eu][Planner crash in mcv_get_match_bitmap]]                                                                                 | [[http://git.postgresql.org/pg/commitdiff/e8b6ae2130e3a95bb776708a9a7c9cb21fe8ac87][commit]]                 | 2019-07-10 |
-| [[https://www.postgresql.org/message-id/87y30r8sls.fsf@ansel.ydns.eu][FailedAssertion("!(rel->reloptkind == RELOPT_BASEREL)", File: "equivclass.c", Line: 764)]]                              | [[http://git.postgresql.org/pg/commitdiff/e1a0f6a983068675813074847e1d0d61bd37ac0e][commit]]                 | 2018-07-21 |
+| [[https://www.postgresql.org/message-id/87y30r8sls.fsf@ansel.ydns.eu][FailedAssertion("!(rel->reloptkind == RELOPT_BASEREL)", File: "equivclass.c", Line: 764)]]                              | [[http://git.postgresql.org/pg/commitdiff/e1a0f6a983068675813074847e1d0d61bd37ac0e][commit]]                 | 2019-07-21 |
 
 * Libraries and extensions
 ** Score list
