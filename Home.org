@@ -94,7 +94,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://github.com/ChristophBerg/pg_dirtyread][pg_dirtyread]]      | [[https://github.com/ChristophBerg/pg_dirtyread/issues/2][Failed assertion on hot standby]]                     | [[https://github.com/ChristophBerg/pg_dirtyread/commit/fdaa40dcd04d5325cfc5b7015d124603aa5caf2f][commit]] | 2017-08-05 |
 | [[https://github.com/orafce/orafce][orafce]]            | [[https://github.com/orafce/orafce/issues/59][Crashes due to insufficent argument checking]]        | [[https://github.com/orafce/orafce/commit/6b89c07a00a92bd9c2f674b15797b3baba4482f7][commit]] | 2017-08-27 |
 | [[https://github.com/dalibo/powa-archivist][powa]]              | [[https://github.com/dalibo/powa-archivist/issues/10][Crash on pg_reload_conf()]]                           | [[https://github.com/dalibo/powa-archivist/commit/3e71401602dfa945ec4b513df507b84389fc2393][commit]] | 2017-09-10 |
-| [[https://www.gnu.org/software/libc/][glibc]]             | [[https://sourceware.org/bugzilla/show_bug.cgi?id=22238][NULL pointer dereference in dlopen on out-of-memory]] |        | 2017-10-03 |
+| [[https://www.gnu.org/software/libc/][glibc]]             | [[https://sourceware.org/bugzilla/show_bug.cgi?id=22238][NULL pointer dereference in dlopen on out-of-memory]] | [[https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=3e3c904daef69b8bf7d5cc07f793c9f07c3553ef][commit]] | 2017-10-03 |
 
 * SQLite3
 ** Score list
