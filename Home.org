@@ -90,7 +90,8 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://www.postgresql.org/message-id/87sg8tqhsl.fsf@aurora.ydns.eu][Failed assertion during partition pruning]]                                                                             | [[http://git.postgresql.org/pg/commitdiff/fb2d645dd53ff571572d830e830fc8c368063802][commit]]                 | 2020-11-28 |
 | [[https://www.postgresql.org/message-id/87blfgqa4t.fsf@aurora.ydns.eu][Planner error on lateral joins]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/b1738ff6ab73203cbbc02d7fb82941dbc061d301][commit]]                 | 2020-11-29 |
 | [[https://www.postgresql.org/message-id/87v9doorz7.fsf@aurora.ydns.eu][parallel worker errors "subplan ... was not initialized"]]                                                              | [[http://git.postgresql.org/pg/commitdiff/86b7cca72d4d0a4e043fac0a2cdd56218ff2f258][commit]]                 | 2020-11-29 |
-| [[https://postgr.es/m/20210612023324.GT16435@telsasoft.com][pg_filenode_relation(0,0) elog]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/1250aad42520fd5a3db68d6381997b7e1f9bb4aa][commit]]                 | 2021-06-21 |
+| [[https://postgr.es/m/20210612023324.GT16435@telsasoft.com][pg_filenode_relation(0,0) elog]]                                                                                        | [[http://git.postgresql.org/pg/commitdiff/1250aad42520fd5a3db68d6381997b7e1f9bb4aa][commit]]                 | 2021-06-12 |
+| [[https://www.postgresql.org/message-id/20210915230959.GB17635%40ahch-to][right join with partitioned table crash]]                        | [[http://git.postgresql.org/pg/commitdiff/a21049fd3f64518c8a7227cf07c56f2543241db2][commit]]                 | 2021-09-15 |
 
 * Libraries and extensions
 ** Score list
