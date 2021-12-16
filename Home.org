@@ -165,3 +165,12 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6474][6474: Assertion error in exp_bin (sqlsmith)]]                                        | 2017-11-22 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6477][6477: assertion eror rel_push_project_up (sqlsmith)]]                                | 2017-12-14 |
 | [[http://www.monetdb.org/bugzilla/show_bug.cgi?id=6480][6480: Segfault in mvc_find_subexp (sqlsmith)]]                                       | 2017-12-10 |
+* TimescaleDB
+
+[[https://github.com/timescale/timescaledb/search?q=SQLSmith&type=commits][https://github.com/timescale/timescaledb/search?q=SQLSmith&type=commits]]
+
+** Score list
+| finding/discussion                                                                         | status |       when |
+|--------------------------------------------------------------------------------------------+--------+------------|
+| Fix time_bucket comparison transformation | [[https://github.com/timescale/timescaledb/commit/1b4780df3127565991a7a6e7436f3743663c0a6d][commit]] | 2021-11-08 |
+| Fix assertion failure in cursor_fetcher_rewind | [[https://github.com/timescale/timescaledb/commit/7591f7f1f3a03b25d69f96159244e7f8ce84574b][commit]] | 2021-12-13 |
