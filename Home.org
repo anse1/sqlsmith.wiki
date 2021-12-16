@@ -170,7 +170,7 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 [[https://github.com/timescale/timescaledb/search?q=SQLSmith&type=commits][https://github.com/timescale/timescaledb/search?q=SQLSmith&type=commits]]
 
 ** Score list
-| finding/discussion                                                                         | status |       when |
+| finding                                                                         | status |       when |
 |--------------------------------------------------------------------------------------------+--------+------------|
 | Fix time_bucket comparison transformation | [[https://github.com/timescale/timescaledb/commit/1b4780df3127565991a7a6e7436f3743663c0a6d][commit]] | 2021-11-08 |
 | Fix assertion failure in cursor_fetcher_rewind | [[https://github.com/timescale/timescaledb/commit/7591f7f1f3a03b25d69f96159244e7f8ce84574b][commit]] | 2021-12-13 |
