@@ -174,3 +174,41 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 |--------------------------------------------------------------------------------------------+--------+------------|
 | Fix time_bucket comparison transformation | [[https://github.com/timescale/timescaledb/commit/1b4780df3127565991a7a6e7436f3743663c0a6d][commit]] | 2021-11-08 |
 | Fix assertion failure in cursor_fetcher_rewind | [[https://github.com/timescale/timescaledb/commit/7591f7f1f3a03b25d69f96159244e7f8ce84574b][commit]] | 2021-12-13 |
+
+* YugabyteDB (via [[https://github.com/def-/sqlsmith][def-/sqlsmith]])
+
+[[https://github.com/yugabyte/yugabyte-db/issues?q=is%3Aissue+in%3Atitle+sqlsmith][https://github.com/yugabyte/yugabyte-db/issues?q=is%3Aissue+in%3Atitle+sqlsmith]]
+** Score list
+| github issue                                                                       |       date |
+|------------------------------------------------------------------------------------+------------|
+| [[https://github.com/yugabyte/yugabyte-db/issues/11066][DocDB SQLsmith ERROR: errstart was not called / Already marked as completed]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11220][YSQL SQLsmith Stuck query in ReplicationSlotAllocationLock, can't be cancelled]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11221][YSQL SQLsmith ERROR: Illegal state: Transaction for catalog table write operation 'sql_features' not found]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11222][YSQL SQLsmith ERROR: Remote error: Illegal state (yb/client/transaction.cc:678): Attempt to release transaction in the wrong state: kAborted]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11223][YSQL SQLsmith ERROR: unexpected duplicate for tablespace 0, relfilenode 0]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11224][YSQL SQLsmith ERROR: cache lookup failed for type 12227]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11225][YSQL SQLsmith ERROR: could not open relation with OID 1]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11226][YSQL SQLsmith ERROR: Operation failed. Try again: Operation failed. Try again (yb/tablet/transaction_participant.cc:296): Unknown transaction, could be recently aborted (pgsql error 40001)]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11229][YSQL SQLsmith Internal error (yb/common/ql_expr.cc:702): Unable to initialize catalog manager: Failed to initialize sys tables async: Failed log replay. Reason: Column unexpectedly not found in cache]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11233][YSQL SQLsmith TRAP: FailedAssertion("!(bms_is_subset(appendrel->lateral_relids, required_outer))", File: "../../../../../../../src/postgres/src/backend/optimizer/util/relnode.c", Line: 1543)]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11235][YSQL SQLsmith TRAP: FailedAssertion("!(!((allPgXactproc->pgprocno.xid) != ((TransactionId) 0)))", File: "../../../../../../../src/postgres/src/backend/storage/ipc/procarray.c", Line: 440)]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11237][DocDB SQLsmith ERROR: transaction ID is in the future]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11250][YSQL SQLsmith TRAP: BadArgument("!(((context) != ((void*)0) && (((((const Node*)((context)))->type) == T_AllocSetContext) ((((const Node*)((context)))->type) == T_SlabContext) ((((const Node*)((context)))->type) == T_GenerationContext))))", File:]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11251][YSQL SQLsmith TRAP: FailedAssertion("!(buflen - 1 == '\0')", File: "../../../../../src/postgres/src/common/psprintf.c", Line: 123)]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11253][YSQL SQLsmith TRAP: FailedAssertion("!(IsSearchNull(ybScan->keyi.sk_flags))", File: "../../../../../../../src/postgres/src/backend/access/yb_access/yb_scan.c", Line: 838)]] | 2022-01-26 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11259][YSQL SQLsmith AddressSanitizer: heap-use-after-free in yb::pggate::PgMemctx::Clear()]] | 2022-01-27 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11260][YSQL SQLsmith AddressSanitizer: SEGV on unknown address 0x000000000408 in yb::PgsqlResponsePB::SharedCtor()]] | 2022-01-27 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11300][YSQL SQLsmith TRAP: FailedAssertion("!(tuple != ((void*)0))", File: "../../../../../../src/postgres/src/backend/executor/execTuples.c", Line: 355)]] | 2022-02-01 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11301][YSQL SQLsmith ../../src/yb/rpc/outbound_call.cc:183 Check failed: IsFinished()]] | 2022-02-01 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11302][YSQL SQLsmith ../../src/yb/rpc/proxy.cc:112 Timeout to wait resolve to complete]] | 2022-02-01 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11303][YSQL SQLsmith Delete statement involving triggers fails assertion in debug build for invalid tupleid]] | 2022-02-01 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11308][YSQL SQLsmith ../../src/yb/client/meta_cache.cc:2159 Destructing LookupDataGroup(0x00000001236314f8), running_request_number: 7 with non empty lookups: 0x0000000123631520 -> deadline: partition_start:]] | 2022-02-01 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11348][YSQL SQLsmith AddressSanitizer: heap-use-after-free in yb::client::internal::Batcher::FlushAsync()]] | 2022-02-03 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11363][YSQL SQLsmith Segmentation fault in YbDatumToText()]] | 2022-02-04 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11365][YSQL SQLsmith Segmentation fault in YBCPgFlushBufferedOperations()]] | 2022-02-04 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11366][YSQL SQLsmith Segmentation fault in quickdie() after <signal handler>]] | 2022-02-04 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11370][YSQL PostGIS SQLsmith Segmentation fault in getPostgisConstants()]] | 2022-02-05 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11371][YSQL SQLsmith Segmentation fault in yb::pggate::YBCPgResetOperationsBuffering()]] | 2022-02-05 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11404][YSQL SQLsmith Segmentation fault after infinite loop in sigusr1_handler()]] | 2022-02-09 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11405][YSQL SQLsmith Segmentation fault in yb::rpc::Proxy::DoAsyncRequest() during ANALYZE]] | 2022-02-09 |
+| [[https://github.com/yugabyte/yugabyte-db/issues/11213][DocDB SQLsmith util/uuid: ERROR: Corruption: Invalid length of binary data with TransactionId '': 0 (expected 16)]] | 2022-02-22 |
