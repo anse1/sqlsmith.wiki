@@ -215,3 +215,37 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://github.com/yugabyte/yugabyte-db/issues/11404][YSQL SQLsmith Segmentation fault after infinite loop in sigusr1_handler()]] | 2022-02-09 |
 | [[https://github.com/yugabyte/yugabyte-db/issues/11405][YSQL SQLsmith Segmentation fault in yb::rpc::Proxy::DoAsyncRequest() during ANALYZE]] | 2022-02-09 |
 | [[https://github.com/yugabyte/yugabyte-db/issues/11213][DocDB SQLsmith util/uuid: ERROR: Corruption: Invalid length of binary data with TransactionId '': 0 (expected 16)]] | 2022-02-22 |
+
+* Materialize (via [[https://github.com/def-/sqlsmith/tree/materialize][def-/sqlsmith/tree/materialize]])
+
+[[https://github.com/MaterializeInc/materialize/issues?q=is%3Aissue+in%3Atitle+sqlsmith+label%3AC-bug+][https://github.com/MaterializeInc/materialize/issues?q=is%3Aissue+in%3Atitle+sqlsmith+label%3AC-bug+]]
+** Score list
+| github issue                                                                       |       date |
+|------------------------------------------------------------------------------------+------------|
+| [[https://github.com/MaterializeInc/materialize/issues/17616][thread 'coordinator' panicked at 'called Result::unwrap() on an Err value: Can't union types: Oid and String']] | 2023-02-10 |
+| [[https://github.com/MaterializeInc/materialize/issues/17652][Cancellations not propagated to clusterd, can't run other queries on cluster until clusterd process killed]] | 2023-02-13 |
+| [[https://github.com/MaterializeInc/materialize/issues/17762][mz_transform: Optimizer::optimize(): internal transform error: scalar types do not match]] | 2023-02-21 |
+| [[https://github.com/MaterializeInc/materialize/issues/17775][mz_repr::row::encoding: protobuf decoding found Dummy datum]] | 2023-02-21 |
+| [[https://github.com/MaterializeInc/materialize/issues/17807][ERROR: Evaluation error: internal error: invalid input type]] | 2023-02-23 |
+| [[https://github.com/MaterializeInc/materialize/issues/17870][ERROR: cannot reference pseudo type pg_catalog.list]] | 2023-02-28 |
+| [[https://github.com/MaterializeInc/materialize/issues/17871][ERROR: operator is not unique: "char" = character]] | 2023-02-28 |
+| [[https://github.com/MaterializeInc/materialize/issues/17874][Invalid data in source, saw retractions]] | 2023-02-28 |
+| [[https://github.com/MaterializeInc/materialize/issues/17897][ERROR: internal error: unimplemented join]] | 2023-03-02 |
+| [[https://github.com/MaterializeInc/materialize/issues/17898][thread 'tokio:work-2' panicked at 'capacity overflow']] | 2023-03-02 |
+| [[https://github.com/MaterializeInc/materialize/issues/17899][ERROR: coalesce could not convert type character to "char"]] | 2023-03-02 |
+| [[https://github.com/MaterializeInc/materialize/issues/17978][thread 'coordinator' panicked at 'Datum::unwrap_int32 called on Int16(0)']] | 2023-03-07 |
+| [[https://github.com/MaterializeInc/materialize/issues/17981][Evaluation error: unit '...' not recognized]] | 2023-03-07 |
+| [[https://github.com/MaterializeInc/materialize/issues/17984][thread 'timely:work-0' panicked at 'can not convert float seconds to Duration: value is negative']] | 2023-03-07 |
+| [[https://github.com/MaterializeInc/materialize/issues/17993][thread 'coordinator' panicked at 'Expression in join plan is not bound at time of use']] | 2023-03-07 |
+| [[https://github.com/MaterializeInc/materialize/issues/18008][thread 'timely:work-0' panicked at 'internal error: invalid encoded state: couldn't decode batch at key ...: External format error: File out of specification: A parquet file must containt a header and footer with at least 12 bytes]] | 2023-03-08 |
+| [[https://github.com/MaterializeInc/materialize/issues/18017][thread 'coordinator' panicked at 'internal error: entered unreachable code: Float8 is not a range element type']] | 2023-03-09 |
+| [[https://github.com/MaterializeInc/materialize/issues/18023][ERROR: internal transform error: scalar types do not match:]] | 2023-03-09 |
+| [[https://github.com/MaterializeInc/materialize/issues/18036][thread 'timely:work-0' panicked at 'Datum::unwrap_string called on Null']] | 2023-03-09 |
+| [[https://github.com/MaterializeInc/materialize/issues/18038][thread 'timely:work-0' panicked at 'batch fetcher could not fetch batch part: unexpected missing blob: ... for shard: ...']] | 2023-03-10 |
+| [[https://github.com/MaterializeInc/materialize/issues/18043][ERROR: WHERE clause error: sum(interval) not yet supported]] | 2023-03-10 |
+| [[https://github.com/MaterializeInc/materialize/issues/18044][ERROR: array_agg on arrays not yet supported]] | 2023-03-10 |
+| [[https://github.com/MaterializeInc/materialize/issues/18045][thread 'coordinator' panicked at 'assertion failed: !self.expressions.iter().any(e e.contains_temporal())']] | 2023-03-10 |
+| [[https://github.com/MaterializeInc/materialize/issues/18048][ERROR: Unsupported temporal predicate. Note: mz_now() must be directly compared to a mz_timestamp-castable expression. Expression found: (mz_now() < mz_now())]] | 2023-03-10 |
+| [[https://github.com/MaterializeInc/materialize/issues/18057][thread 'timely:work-0' panicked at 'Invalid argument to AggregateFunc::Any: Int64(43)']] | 2023-03-10 |
+| [[https://github.com/MaterializeInc/materialize/issues/18144][thread 'coordinator' panicked at 'into_element called on collection with more than one element']] | 2023-03-15 |
+| [[https://github.com/MaterializeInc/materialize/issues/18188][ERROR: unexpected ScalarExpr in uncorrelated plan]] | 2023-03-16 |
