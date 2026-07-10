@@ -249,3 +249,22 @@ When you find bugs using sqlsmith, don't hesitate to update the score list!
 | [[https://github.com/MaterializeInc/materialize/issues/18057][thread 'timely:work-0' panicked at 'Invalid argument to AggregateFunc::Any: Int64(43)']] | 2023-03-10 |
 | [[https://github.com/MaterializeInc/materialize/issues/18144][thread 'coordinator' panicked at 'into_element called on collection with more than one element']] | 2023-03-15 |
 | [[https://github.com/MaterializeInc/materialize/issues/18188][ERROR: unexpected ScalarExpr in uncorrelated plan]] | 2023-03-16 |
+
+* pgrust
+
+https://github.com/malisper/pgrust/issues?q=is%3Aissue%20sqlsmith
+
+** Score list
+
+| nr | issue                                                                                       |       date |
+|----+---------------------------------------------------------------------------------------------+------------|
+| 28 | ERROR: subquery does not have attribute 3                                                   | 2026-07-10 |
+| 23 | Crash on SELECT numrange_subdiff(1,1)                                                       | 2026-07-09 |
+| 22 | ERROR: hash fn: by-reference argument missing from the by-ref lane                          | 2026-07-09 |
+| 21 | ERROR: plan should not reference subplan's variable                                         | 2026-07-09 |
+| 20 | ERROR: SubLink::clone: subselect is an embedded owned Query [...])                          | 2026-07-09 |
+| 19 | ERROR: AlternativeSubPlanExpr::clone: transient planner node, never present at execution    | 2026-07-09 |
+| 18 | ERROR: unexpected null/empty node string                                                    | 2026-07-09 |
+| 17 | ERROR: could not find pathkey item to sort                                                  | 2026-07-09 |
+| 16 | ERROR: SubPlanExpr::clone: SubPlan carries context-allocated children; clone the plan [...] | 2026-07-09 |
+
