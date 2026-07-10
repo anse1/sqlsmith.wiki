@@ -4,7 +4,7 @@
 - The =regression= database left behind by postgres' =make installcheck= is a good candidate to run against
 - Use [[http://www.nongnu.org/failmalloc/][libfailmalloc]] to hunt out-of-memory bugs
 - Starting the postmaster with =-T= makes it stop processes on a crash instead of doing a crash recovery
-- Use [sqlreduce](https://github.com/credativ/sqlreduce) for automatic minimization of testcases
+- Use [[https://github.com/credativ/sqlreduce][sqlreduce]] for automatic minimization of testcases
 
 ** Score list
 
